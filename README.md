@@ -48,3 +48,9 @@ Your score is calculated based on how many rounds you survive!
 ## 📈 Score Calculation
 - **+1 point** for every successfully completed round.
 - The score is displayed at the end when the player loses.
+
+
+## 🙏 Thank You  
+Thank you for visiting my GitHub project! 💙  
+I hope you enjoyed exploring the **Simon Says Game** as much as I enjoyed building it.  
+Your feedback, suggestions, and stars ⭐ are always welcome!  
