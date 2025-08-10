@@ -3,13 +3,12 @@
 
 A simple and interactive **Simon Says** game built using **JavaScript (DOM manipulation)** along with basic **HTML** and **CSS**.  
 The game challenges your memory by generating a random sequence of colored buttons that you must repeat in the correct order.  
-Your score is calculated based on how many rounds you survive!
 
+Your score is calculated based on how many rounds you survive!
 ---
 
 ## 📸 Preview
-![Simon Says Game Screenshot](Screenshot.png)  
-*(Replace with actual screenshot path or GitHub image link)*
+<img width="1920" height="1020" alt="Screenshot 2025-08-10 191708" src="https://github.com/user-attachments/assets/0845fd74-0cb2-46e1-a836-fd22dc3f9391" />
 
 ---
 
@@ -39,4 +38,13 @@ Your score is calculated based on how many rounds you survive!
 
 ---
 
-## 📂 Project Structure
+## 💡 Key JavaScript Concepts Used
+- **DOM Selection & Manipulation**
+- **Event Listeners** (`keydown`, `click`)
+- **Array Handling** for sequence storage
+- **Timers** (`setTimeout`) for button flashes
+- **Game State Management** (start, sequence, user clicks)
+
+## 📈 Score Calculation
+- **+1 point** for every successfully completed round.
+- The score is displayed at the end when the player loses.
